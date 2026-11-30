@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="profile-banner.png" width="100%" alt="Statistics | Data Analytics | Data Science">
+</p>
 ## Hi, I'm Leyla 👋
 
 **Statistician | Data Analyst | Data Scientist**
