@@ -14,31 +14,39 @@ Here, I share selected research and data science projects that reflect my experi
 
 ## 🛠️ Tools & Technologies
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
+**Programming & Databases**
 
-### Data Analysis & Machine Learning
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-### AI & LLM Tools
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7B61FF?style=for-the-badge&logoColor=white)
+**Data Analysis & Machine Learning**
 
-### Databases & Cloud
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square)
 
-### Data Visualization & Business Intelligence
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+**AI & LLM**
 
-### Statistical Software
-![SPSS Statistics](https://img.shields.io/badge/SPSS%20Statistics-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7B61FF?style=flat-square)
 
-### Version Control & Collaboration
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+**Visualization, BI & Reporting**
+
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+
+**Development & Cloud Tools**
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+**Statistical Software**
+
+![SPSS Statistics](https://img.shields.io/badge/SPSS%20Statistics-052FAD?style=flat-square&logo=ibm&logoColor=white)
 
 ## 📂 Featured Projects
 
@@ -92,5 +100,5 @@ An end-to-end project focused on forecasting hourly bike-sharing demand across B
 I'm interested in opportunities where statistical expertise, analytical thinking, and data science come together.
 
 - **GitHub:** [@leylabk](https://github.com/leylabk)
-- **LinkedIn:** [![LinkedIn](https://www.linkedin.com/in/leyla-bakacak-karabenli/)*
+- **LinkedIn:** [![LinkedIn](https://www.linkedin.com/in/leyla-bakacak-karabenli/)
 
