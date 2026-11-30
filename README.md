@@ -27,11 +27,10 @@ Here, I share selected research and data science projects that reflect my experi
 
 ---
 
-## 📂 Featured Projects
 
 ## 📂 Featured Projects
 
-### 1. BikeCast – Bike Sharing Demand Forecasting
+### 🚲 [BikeCast – Bike-Sharing Demand Forecasting](https://github.com/leylabk/BikeCast---Streamlit-app)
 
 *Collaborative Data Science Project*
 
@@ -39,14 +38,16 @@ A machine learning project focused on forecasting hourly bike-sharing demand acr
 
 - Performed data exploration, preprocessing, and feature engineering.
 - Developed and evaluated predictive models using CatBoost.
-- Worked with MySQL database integration.
+- Worked with database integration.
 - Contributed to the interactive Streamlit application.
 
-[View Project on GitHub](https://github.com/leylabk/BikeCast---Streamlit-app) · [Explore Live App](https://bikecast-app.streamlit.app/)
+**Tools & Technologies:** Python, Pandas, Scikit-learn, CatBoost, MySQL, Railway, Streamlit
+
+[Explore Live App](https://bikecast-app.streamlit.app/)
 
 ---
 
-### 2. Growth Model Analysis and Cut-Off Point Estimation in R
+### 📈 [Growth Model Analysis and Cut-Off Point Estimation](https://github.com/leylabk/piecewise-growth-model)
 
 *PhD Research Project*
 
@@ -57,13 +58,14 @@ A statistical modelling project focused on analysing cumulative mortality, compa
 - Identified change points and fitted separate models to each segment.
 - Proposed a piecewise growth modelling approach to improve model fit.
 
-[View Project on GitHub](https://github.com/leylabk/piecewise-growth-model)
+**Tools & Methods:** R, Nonlinear Regression, Statistical Modelling, Model Selection
 
 **Related Publication**
 
 Karabenli, L. B., & Altunay, S. A. (2026). *The cut-off point estimation for piecewise function-based growth model.* Journal of Applied Statistics.
 
-[Read the publication](https://doi.org/10.1080/02664763.2025.2611294)
+[Read Publication](https://doi.org/10.1080/02664763.2025.2611294)
+
 ---
 
 ## 🔍 Areas of Interest
