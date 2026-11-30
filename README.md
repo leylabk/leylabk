@@ -29,16 +29,33 @@ Here, I share selected research and data science projects that reflect my experi
 
 ## 📂 Featured Projects
 
-### 1. Growth Model Analysis and Cut-Off Point Estimation in R
+## 📂 Featured Projects
+
+### 1. BikeCast – Bike Sharing Demand Forecasting
+
+*Collaborative Data Science Project*
+
+A machine learning project focused on forecasting hourly bike-sharing demand across Berlin, Cologne, and Dresden.
+
+- Performed data exploration, preprocessing, and feature engineering.
+- Developed and evaluated predictive models using CatBoost.
+- Worked with MySQL database integration.
+- Contributed to the interactive Streamlit application.
+
+[View Project on GitHub](https://github.com/leylabk/BikeCast---Streamlit-app) · [Explore Live App](https://bikecast-app.streamlit.app/)
+
+---
+
+### 2. Growth Model Analysis and Cut-Off Point Estimation in R
 
 *PhD Research Project*
 
-A statistical modelling project investigating cumulative mortality data and identifying change points in growth patterns.
+A statistical modelling project focused on analysing cumulative mortality, comparing growth models, and detecting changes in mortality patterns.
 
 - Applied Exponential, Gompertz, and Logistic growth models.
-- Developed a piecewise growth modelling approach.
-- Estimated cut-off points using a generalized growth model.
 - Compared model performance using AIC and BIC.
+- Identified change points and fitted separate models to each segment.
+- Proposed a piecewise growth modelling approach to improve model fit.
 
 [View Project on GitHub](https://github.com/leylabk/piecewise-growth-model)
 
@@ -47,20 +64,6 @@ A statistical modelling project investigating cumulative mortality data and iden
 Karabenli, L. B., & Altunay, S. A. (2026). *The cut-off point estimation for piecewise function-based growth model.* Journal of Applied Statistics.
 
 [Read the publication](https://doi.org/10.1080/02664763.2025.2611294)
-
-### 2. BikeCast – Bike Sharing Demand Forecasting
-
-*Collaborative Data Science Project*
-
-A project focused on forecasting hourly bike-sharing demand across Berlin, Cologne, and Dresden.
-
-- Data exploration, processing, and feature engineering.
-- Machine learning modelling using CatBoost.
-- MySQL integration and model evaluation.
-- Contribution to the interactive Streamlit application.
-
-[View Project on GitHub](https://github.com/leylabk/BikeCast---Streamlit-app) · [Explore Live App](https://bikecast-app.streamlit.app/)
-
 ---
 
 ## 🔍 Areas of Interest
@@ -73,4 +76,4 @@ Statistical Analysis & Modelling · Data Analytics · Data Science · Machine Le
 
 I'm interested in opportunities where statistical expertise, analytical thinking, and data science come together.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leyla-bakacak-karabenli/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leyla-bakacak-karabenli/)
