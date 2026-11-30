@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="profile-banner.png" height="200" alt="Statistics | Data Analytics | Data Science">
-</p>
   
 ## Hi, I'm Leyla 👋
 
