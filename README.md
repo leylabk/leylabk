@@ -50,14 +50,12 @@ An end-to-end machine learning project focused on forecasting hourly bike-sharin
 
 ### ⚖️ [DarkBot – RAG-Based AI Chatbot](https://github.com/leylabk/RAG_Chatbot)
 
-*Collaborative AI / Generative AI Project Project*
+*Collaborative AI / Generative AI Project*
 
 An AI-powered chatbot that helps users understand consumer rights and relevant legal provisions in Germany using Retrieval-Augmented Generation (RAG).
 
-- Implemented a RAG pipeline for document-based knowledge retrieval.
-- Integrated LLM inference using Groq API.
-- Developed semantic search using Hugging Face sentence-transformer embeddings.
-- Processed legal documents, including the German Civil Code (BGB).
+- Implemented a RAG pipeline for document-based knowledge retrieval and semantic search using Hugging Face embeddings.
+- Integrated Groq LLM inference and processed legal documents, including the German Civil Code (BGB).
 - Built an interactive chatbot interface using Gradio.
 - Deployed the chatbot on Railway for public access.
 
