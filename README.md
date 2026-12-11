@@ -35,12 +35,12 @@ Here, I share selected research and data science projects that reflect my experi
 
 *Collaborative Data Science Project*
 
-A machine learning project focused on forecasting hourly bike-sharing demand across Berlin, Cologne, and Dresden.
+An end-to-end machine learning project focused on forecasting hourly bike-sharing demand across Berlin, Cologne, and Dresden using real-time weather and temporal data.
 
-- Performed data exploration, preprocessing, and feature engineering.
+- Performed data collection, preprocessing, exploratory data analysis, and feature engineering.
 - Developed and evaluated predictive models using CatBoost.
-- Worked with database integration.
-- Contributed to the interactive Streamlit application.
+- Worked on database integration using MySQL.
+- Contributed to the development of an interactive Streamlit application.
 
 **Tools & Technologies:** Python, Pandas, Scikit-learn, CatBoost, MySQL, Railway, Streamlit
 
